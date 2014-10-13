@@ -6,8 +6,8 @@ Welcome to the gen-ack-auth wiki!
 1. narrow in on corpus
 Previous work has focused on "bioinformatics" as our exemplar technoscience discipline.  We could
  <br>a) Continue work with initial three journals studied
- b) Expand to further bioinformatics journals
- c) Expand beyond that.
+ <br>b) Expand to further bioinformatics journals
+ <br>c) Expand beyond that.
 
 1. if we add more journals -- need to better explore where acknowledgements are stored in each journal's JATS.  This is going to be highly irregular.
 
