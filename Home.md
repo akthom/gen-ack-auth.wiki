@@ -3,11 +3,11 @@ Welcome to the gen-ack-auth wiki!
 
 **Technoscience subset Proof of Concept for field exam:**
 
-1. Corpus
+1. Corpus --
 Previous work has focused on "bioinformatics" as our exemplar technoscience discipline.   For this small run, will:
  <br>a) Continue work with initial three journals studied, but expand to include most recent corpus
  <br>b) possibly expand to include more journals.  This might be too time consuming because who knows where each journal's acknowledgement statements are stored (might not be in <ack> tag)
-1. Precision and recall
+1. Precision and recall --
 Do a quick assessment of this -- then do a "brute force" find-and-replace of non-people PERSONS and then reassess
 1. Gender sort of authors and acknowledgees
 1. analysis
