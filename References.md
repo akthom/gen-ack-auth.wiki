@@ -7,3 +7,5 @@
 [on male nerd entitlement (laurie penny, new statesman)](http://www.newstatesman.com/laurie-penny/on-nerd-entitlement-rebel-alliance-empire)
 
 [not all nerds (new inquiry)](http://thenewinquiry.com/essays/not-all-nerds/)
+
+Nanotechnology researchers’ collaboration relationships: A gender analysis of access to scientific information [link](http://sss.sagepub.com/content/45/1/100?etoc)
